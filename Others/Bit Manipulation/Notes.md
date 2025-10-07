@@ -1,0 +1,12 @@
+1) setTthBit
+2) getIthBit
+3) clearIthBit
+4) clearIthBits
+5) updateIthBit
+6) clearBitInRange
+7) countOne
+8) convertToBinary
+9) power()
+10) fastExpo()
+11) findEvenOdd()
+12) isPowerOfTwo()
